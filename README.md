@@ -1,13 +1,39 @@
-# Hi, I’m Vivek Sarathe
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Vivek Sarathe · Full-stack & backend" width="900">
+</p>
 
-I study Computer Science and AI at Scaler School of Technology. I build full-stack apps and backend systems, with projects in payment verification, real-time tracking, and reliable recovery.
+<p align="center">
+  <strong>I build full-stack apps and the systems behind them.</strong><br>
+  Computer Science & AI at Scaler School of Technology · Bengaluru
+</p>
 
-## Selected projects
+<p align="center">
+  <a href="https://vivekportfolio-omega.vercel.app/"><strong>Portfolio ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/viveksarathe/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-| Project | What I worked on | See it in action |
-| --- | --- | --- |
-| [Sahuji Papad](https://github.com/KillerMeritus/sahujipapad) | Built the storefront and admin dashboard, and implemented Razorpay checkout verification and webhook recovery. | [Payment verification PR](https://github.com/KillerMeritus/sahujipapad/pull/2) |
-| [DevForge Recovery Console](https://github.com/KillerMeritus/devforge-key-identity-guard) | Worked with team LLOQ on a DevForge Track 4 project covering device revocation, interrupted key rotation, and audit verification. | [Crash-recovery walkthrough](https://github.com/KillerMeritus/devforge-key-identity-guard#two-minute-recovery-demo) |
-| [Scaler Bus App](https://github.com/KillerMeritus/Scaler-bus-app) | Developed a campus bus tracking app with live GPS and views for students, drivers, and admins. | [Video demo](https://www.loom.com/share/0df28d0521504cac85128895d81e194e) |
+## What I’ve built
 
-[Portfolio](https://vivekportfolio-omega.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/viveksarathe/)
+### 🛒 Sahuji Papad
+A live storefront I built end to end, from the product catalog and admin dashboard to Razorpay checkout. A signed webhook can confirm a captured payment even if the customer closes the browser.
+
+[Visit the store](https://sahujipapad.com/) · [Read the payment PR](https://github.com/viveksarathe/sahujipapad/pull/2) · [Source](https://github.com/viveksarathe/sahujipapad)
+
+### 🔐 DevForge Recovery Console
+Built with team LLOQ for DevForge Track 4. The demo interrupts a key rotation mid-flight, restarts the worker, and shows which key version survived and whether device revocation still holds.
+
+[Try the recovery walkthrough](https://github.com/viveksarathe/devforge-key-identity-guard#two-minute-recovery-demo) · [Source](https://github.com/viveksarathe/devforge-key-identity-guard)
+
+### 🚌 Scaler Bus
+A campus transport app that streams bus locations and arrival estimates, with separate views for students, drivers, and admins.
+
+[Watch the demo](https://www.loom.com/share/0df28d0521504cac85128895d81e194e) · [Source](https://github.com/viveksarathe/Scaler-bus-app)
+
+## More projects
+
+- [YAML Orchestrator](https://github.com/viveksarathe/YAML-based-Multi-Agent-AI-orchestrator-Engine) runs multi-agent workflows defined in YAML.
+- [Focusa](https://github.com/viveksarathe/focusa-app) combines focus timers and study rooms with live WebSocket updates.
+- [Java Shell](https://github.com/viveksarathe/shell-java) implements command parsing, pipes, and I/O redirection.
+
+**Tools I use** · JavaScript · React · Node.js · Express · MongoDB · Python · FastAPI · Java
